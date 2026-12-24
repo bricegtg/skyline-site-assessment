@@ -407,7 +407,7 @@ ROOF_LEAK_INSPECTION = {
                      "Post-repair verification survey",
                  ]},
                 {"key": "moisture_mapping", "label": "Moisture map deliverable required?", "type": "yesno",
-                 "help": "Scaled roof map with wet areas outlined in colour, matched to marked areas on the physical roof."},
+                 "help": "Scaled roof map with wet areas outlined in color, matched to marked areas on the physical roof."},
                 {"key": "verification_marking", "label": "On-roof marking of anomalies (spray paint / flags)?", "type": "yesno"},
                 {"key": "budget_repair_estimate", "label": "Do you also want a rough repair-cost estimate in the report?", "type": "yesno"},
                 {"key": "certified_thermographer_required", "label": "Level II or III certified thermographer required?", "type": "yesno",
